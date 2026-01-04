@@ -1,6 +1,5 @@
 ### 5. Bitmap-Conversion-Guide
 
-```markdown
 # Bitmap Conversion Guide
 
 The library supports 4bpp (16 grayscale levels) bitmaps packed as two pixels per byte (high nibble first, horizontal packing). Use these with `draw4bppBitmap(x, y, myBitmap, width, height)` for PROGMEM or RAM-based images.
