@@ -1,5 +1,3 @@
-# Advanced Usage
-
 ## Non-Blocking DMA Transfers
 
 ```cpp
