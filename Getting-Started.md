@@ -1,6 +1,6 @@
-# Getting Started
+# **Getting Started**
 
-## Installation
+## **Installation**
 1. Install the [Arduino-Pico core](https://github.com/earlephilhower/arduino-pico) by Earle F. Philhower.
 2. Download this library:
    - GitHub → Code → Download ZIP
@@ -9,7 +9,7 @@
    - Adafruit GFX Library
    - Adafruit GrayOLED Library
 
-## Basic Example (SPI)
+## **Basic Example (SPI)**
 
 ```cpp
 #include <PicoGFX_SSD1322.h>
