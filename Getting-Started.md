@@ -1,5 +1,3 @@
-# **Getting Started**
-
 ## **Installation**
 1. Install the [Arduino-Pico core](https://github.com/earlephilhower/arduino-pico) by Earle F. Philhower.
 2. Download this library:
