@@ -1,0 +1,1 @@
+The library automatically tracks changed areas and only transfers those, saving bandwidth.
