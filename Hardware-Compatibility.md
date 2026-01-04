@@ -1,10 +1,8 @@
-# Hardware Compatibility
-
-## Supported Displays
+## **Supported Displays**
 - Common 256×64 SSD1322 modules (2.7"–3.12" diagonal)
 - SPI interface recommended for best performance
 
-## Wiring (SPI to Raspberry Pi Pico)
+## **Wiring (SPI to Raspberry Pi Pico)**
 
 Typical pinout for most modules:
 
@@ -20,5 +18,5 @@ Typical pinout for most modules:
 
 (Note: The third result is for a similar SSD1306—adapt as needed.)
 
-## I2C Wiring
+## **I2C Wiring**
 Use standard Wire pins (GP4 SDA, GP5 SCL) and address 0x3D.
