@@ -3,7 +3,6 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Key Features](Key-Features)
 - [Hardware Compatibility](Hardware-Compatibility)
 - [Advanced Usage](Advanced-Usage)
 - [Double Buffering & Dirty Rectangles](Double-Buffering-&-Dirty-Rectangles)
