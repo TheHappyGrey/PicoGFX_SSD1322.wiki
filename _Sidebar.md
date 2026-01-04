@@ -1,5 +1,0 @@
-* [[Home]]
-* [[Getting-Started]]
-* [[Hardware-Compatibility]]
-* [[Advanced-Usage]]
-* [[Bitmap-Conversion-Guide]]
