@@ -1,4 +1,6 @@
-## Non-Blocking DMA Transfers
+# **Non-Blocking DMA Transfers**
+
+## **Example Sketch**
 
 ```cpp
 void displayComplete() {
